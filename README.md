@@ -2,7 +2,7 @@
 ## 中文社区「东方非想天则」游戏指南✨
 ## Chinese community Wiki for "Touhou 12.3 Hisoutenoku"✨
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/soku-cn/soku-cn.github.io)
+[[询问 DeepWiki]](https://deepwiki.com/soku-cn/soku-cn.github.io)
 
 [简体中文](./README.md)
 [English](./README_EN.md)
@@ -12,7 +12,7 @@
 
 - [推荐使用]：[自动分流](https://wiki.514.live/) 自动选择最快速度源。
 
-- 境内网络：~~[Gitee Pages已不再提供服务](https://soku-cn.gitee.io)~~ [HK 镜像站点](https://3322428.xyz)
+- 境内网络：[HK 镜像站点](https://3322428.xyz)
 
 - 全球网络：[[**推荐**]Vercel](https://hisoutensoku-cn-wiki.vercel.app) | [Github Pages](https://soku-cn.github.io)
 
